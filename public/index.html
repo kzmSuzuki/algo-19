@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>クライアント側暗号化デモ</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🔐 クライアント側暗号化通信</h1>
+
+      <div class="warning">
+        ⚠️
+        <strong>重要:</strong>
+        この演習では、ブラウザ側（クライアント）で暗号化してから送信します。<br />
+        Wiresharkで見ても暗号文しか見えません！
+      </div>
+
+      <h3>📝 パスワード入力</h3>
+      <input
+        type="password" 
+        id="password"
+        placeholder="ここに秘密のパスワードを入力..."
+        aria-label="パスワード入力欄"
+      />
+
+      <button onclick="encryptAndSend()">🔒 暗号化して送信</button>
+
+      <
+      </div>
+    </div>
+
+    <!-- JavaScriptファイルの読み込み -->
+    <script src="encrypt.js"></script>
+  </body>
+</html>
